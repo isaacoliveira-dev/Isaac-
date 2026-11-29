@@ -1,78 +1,80 @@
 <div align="center">
 
-# 👋 Olá! Eu sou Isaac Oliveira Pizo
+# Isaac Oliveira Pizo
 
-### 🎓 Estudante de Desenvolvimento de Sistemas | Explorando o mundo da tecnologia
+### Estudante de Desenvolvimento de Sistemas
+
+Construindo projetos, aprendendo na prática e evoluindo um passo de cada vez.
 
 <p>
-  <img src="https://img.shields.io/badge/Python- iniciante-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <a href="https://github.com/isaacoliveirapizo89-bot">
+    <img src="https://img.shields.io/badge/GitHub-Visite%20meu%20perfil-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/isaac-oliveira-64aa7a3b7">
+    <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
 </p>
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mim
+## Sobre mim
 
-Sou estudante do Ensino Médio integrado ao curso técnico em **Desenvolvimento de Sistemas**. Estou construindo minha base em programação por meio das aulas, estudos e projetos práticos.
+Sou estudante do Ensino Médio integrado ao curso técnico em **Desenvolvimento de Sistemas**. Tenho construído minha base em programação por meio das aulas, estudos e projetos práticos.
 
-Antes de direcionar meus estudos para tecnologia, tive experiência com atendimento e vendas. Essa vivência fortaleceu minha comunicação, responsabilidade e facilidade para lidar com pessoas — competências que levo comigo para a área de TI.
+Minha experiência anterior com atendimento e telemarketing fortaleceu minha comunicação, organização e capacidade de trabalhar com pessoas. Quero unir essas habilidades ao conhecimento técnico e conquistar minha primeira oportunidade na área de Tecnologia da Informação.
 
-Atualmente, busco uma **oportunidade de estágio ou primeira experiência em Tecnologia da Informação**, com disposição para aprender, colaborar e evoluir profissionalmente.
+## Conhecimentos
 
-## 🧰 Tecnologias e ferramentas
+<p>
+  <img src="https://img.shields.io/badge/Python-Básico-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python básico">
+  <img src="https://img.shields.io/badge/HTML5-Fundamentos-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Fundamentos-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-Básico-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript básico">
+  <img src="https://img.shields.io/badge/Git-Controle%20de%20versão-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=flat-square&logo=github" alt="GitHub">
+</p>
 
-| Área | Conhecimentos |
-|---|---|
-| Linguagens | Python, JavaScript (básico) |
-| Desenvolvimento web | HTML5, CSS3 |
-| Ferramentas | Git e GitHub |
-| Fundamentos | Lógica de programação, hardware e software |
+- Lógica de programação e estruturas condicionais
+- Fundamentos de hardware e software
+- Desenvolvimento web com HTML e CSS
+- Noções de Git e GitHub
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
-| Projeto | O que você encontra | Tecnologias |
+| Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [🔐 Gerador de Senhas](https://github.com/isaacoliveirapizo89-bot/gerador_de_senhas) | Geração de senhas com opções de composição. | Python |
-| [🐍 Verificação de Idade](https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante) | Entrada de dados e estruturas condicionais. | Python |
-| [🎵 Projeto Veigh](https://github.com/isaacoliveirapizo89-bot/Projeto_Veigh) | Exercício de programação inspirado em música. | Python |
-| [📋 Lista de Ativos](https://github.com/isaacoliveirapizo89-bot/listas-de-ativos) | Prática com funções e dados. | Python |
-| [💅 Site de Manicure](https://github.com/isaacoliveirapizo89-bot/site_de_manicure) | Proposta de apresentação de serviços. | HTML, CSS e JS |
-| [🍛 Cardápio de Marmitaria](https://github.com/isaacoliveirapizo89-bot/site_marmitaria_mineira) | Página web para exibir um cardápio. | HTML e CSS |
-| [🏢 Santoro Alimentos](https://github.com/isaacoliveirapizo89-bot/empresa-do-sogro) | Site institucional em desenvolvimento. | HTML e CSS |
-| [💜 Uma Cartinha Especial](https://github.com/isaacoliveirapizo89-bot/meu-amor) | Experiência web com navegação entre páginas. | HTML e CSS |
-| [🌐 Exercícios de HTML](https://github.com/isaacoliveirapizo89-bot/exercicios-de-html) | Prática dos fundamentos de desenvolvimento web. | HTML e CSS |
+| [Gerador de Senhas](https://github.com/isaacoliveirapizo89-bot/gerador_de_senhas) | Aplicação para gerar senhas. | Python |
+| [Verificação de Idade](https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante) | Exercício com entrada de dados e condicionais. | Python |
+| [Projeto Veigh](https://github.com/isaacoliveirapizo89-bot/Projeto_Veigh) | Projeto de prática em Python inspirado em música. | Python |
+| [Site de Manicure](https://github.com/isaacoliveirapizo89-bot/site_de_manicure) | Página de apresentação de serviços. | HTML, CSS e JavaScript |
+| [Marmitaria Mineira](https://github.com/isaacoliveirapizo89-bot/site_marmitaria_mineira) | Página web para apresentação de cardápio. | HTML e CSS |
+| [Santoro Alimentos](https://github.com/isaacoliveirapizo89-bot/empresa-do-sogro) | Projeto de site institucional. | HTML, CSS e JavaScript |
+| [Meu Amor](https://github.com/isaacoliveirapizo89-bot/meu-amor) | Projeto web com proposta pessoal e interativa. | HTML, CSS e JavaScript |
+| [Exercícios de HTML](https://github.com/isaacoliveirapizo89-bot/exercicios-de-html) | Prática dos fundamentos de HTML. | HTML |
 
-## 📚 Atualmente estudando
+## O que estou estudando
 
-- Lógica de programação e Python
+- Aprofundamento em Python e lógica de programação
 - JavaScript e desenvolvimento web
 - Fundamentos de banco de dados
-- Boas práticas com Git e GitHub
+- Organização e boas práticas de código
 
-## 🎯 Objetivos
+## Objetivo profissional
 
-- Fortalecer minha base técnica.
-- Criar projetos cada vez mais completos.
-- Aprender com pessoas experientes na área.
-- Conquistar minha primeira oportunidade profissional em TI.
+Busco uma oportunidade de estágio, jovem aprendiz ou primeira experiência em TI, na qual eu possa aprender com a equipe, contribuir com dedicação e desenvolver minhas habilidades.
 
-## 📫 Contato
+## Contato
 
 - **E-mail:** [isaacoliveirapizo89@gmail.com](mailto:isaacoliveirapizo89@gmail.com)
-- **GitHub:** [@isaacoliveirapizo89-bot](https://github.com/isaacoliveirapizo89-bot)
+- **LinkedIn:** [linkedin.com/in/isaac-oliveira-64aa7a3b7](https://www.linkedin.com/in/isaac-oliveira-64aa7a3b7)
+- **GitHub:** [github.com/isaacoliveirapizo89-bot](https://github.com/isaacoliveirapizo89-bot)
 
 ---
 
 <div align="center">
 
-*Cada projeto é um passo a mais na minha jornada em tecnologia. 🚀*
+*Aprendizado constante. Projetos reais. Evolução todos os dias.*
 
 </div>
