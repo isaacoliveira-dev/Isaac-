@@ -7,7 +7,7 @@
 Construindo projetos, aprendendo na prática e evoluindo um passo de cada vez.
 
 <p>
-  <a href="https://github.com/isaacoliveirapizo89-bot">
+  <a href="https://github.com/isaacoliveira-dev">
     <img src="https://img.shields.io/badge/GitHub-Visite%20meu%20perfil-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/isaac-oliveira-64aa7a3b7">
@@ -45,14 +45,14 @@ Minha experiência anterior com atendimento e telemarketing fortaleceu minha com
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Gerador de Senhas](https://github.com/isaacoliveirapizo89-bot/gerador_de_senhas) | Aplicação para gerar senhas. | Python |
-| [Verificação de Idade](https://github.com/isaacoliveirapizo89-bot/projeto-idade-usando-pyton--nivel--iniciante) | Exercício com entrada de dados e condicionais. | Python |
-| [Projeto Veigh](https://github.com/isaacoliveirapizo89-bot/Projeto_Veigh) | Projeto de prática em Python inspirado em música. | Python |
-| [Site de Manicure](https://github.com/isaacoliveirapizo89-bot/site_de_manicure) | Página de apresentação de serviços. | HTML, CSS e JavaScript |
-| [Marmitaria Mineira](https://github.com/isaacoliveirapizo89-bot/site_marmitaria_mineira) | Página web para apresentação de cardápio. | HTML e CSS |
-| [Santoro Alimentos](https://github.com/isaacoliveirapizo89-bot/empresa-do-sogro) | Projeto de site institucional. | HTML, CSS e JavaScript |
-| [Meu Amor](https://github.com/isaacoliveirapizo89-bot/meu-amor) | Projeto web com proposta pessoal e interativa. | HTML, CSS e JavaScript |
-| [Exercícios de HTML](https://github.com/isaacoliveirapizo89-bot/exercicios-de-html) | Prática dos fundamentos de HTML. | HTML |
+| [Gerador de Senhas](https://github.com/isaacoliveira-dev/gerador_de_senhas) | Aplicação para gerar senhas. | Python |
+| [Verificação de Idade](https://github.com/isaacoliveira-dev/projeto-idade-usando-pyton--nivel--iniciante) | Exercício com entrada de dados e condicionais. | Python |
+| [Projeto Veigh](https://github.com/isaacoliveira-dev/Projeto_Veigh) | Projeto de prática em Python inspirado em música. | Python |
+| [Site de Manicure](https://github.com/isaacoliveira-dev/site_de_manicure) | Página de apresentação de serviços. | HTML, CSS e JavaScript |
+| [Marmitaria Mineira](https://github.com/isaacoliveira-dev/site_marmitaria_mineira) | Página web para apresentação de cardápio. | HTML e CSS |
+| [Santoro Alimentos](https://github.com/isaacoliveira-dev/empresa-do-sogro) | Projeto de site institucional. | HTML, CSS e JavaScript |
+| [Meu Amor](https://github.com/isaacoliveira-dev/meu-amor) | Projeto web com proposta pessoal e interativa. | HTML, CSS e JavaScript |
+| [Exercícios de HTML](https://github.com/isaacoliveira-dev/exercicios-de-html) | Prática dos fundamentos de HTML. | HTML |
 
 ## O que estou estudando
 
@@ -69,7 +69,7 @@ Busco uma oportunidade de estágio, jovem aprendiz ou primeira experiência em T
 
 - **E-mail:** [isaacoliveirapizo89@gmail.com](mailto:isaacoliveirapizo89@gmail.com)
 - **LinkedIn:** [linkedin.com/in/isaac-oliveira-64aa7a3b7](https://www.linkedin.com/in/isaac-oliveira-64aa7a3b7)
-- **GitHub:** [github.com/isaacoliveirapizo89-bot](https://github.com/isaacoliveirapizo89-bot)
+- **GitHub:** [github.com/isaacoliveira-dev](https://github.com/isaacoliveira-dev)
 
 ---
 
