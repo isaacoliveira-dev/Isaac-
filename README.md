@@ -42,18 +42,20 @@ Minha experiência anterior com atendimento e telemarketing também contribuiu p
 - Versionamento e organização de projetos.
 - Noções de segurança da informação e LGPD.
 
-## 🚀 Projetos em destaque
+
+## 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Gerador de Senhas](https://github.com/isaacoliveira-dev/gerador_de_senhas) | Aplicação para geração de senhas. | Python |
-| [Verificação de Idade](https://github.com/isaacoliveira-dev/projeto-idade-usando-pyton--nivel--iniciante) | Exercício com entrada de dados e estruturas condicionais. | Python |
-| [Projeto Veigh](https://github.com/isaacoliveira-dev/Projeto_Veigh) | Projeto de prática em Python inspirado em música. | Python |
-| [Site de Manicure](https://github.com/isaacoliveira-dev/site_de_manicure) | Página web para apresentação de serviços de beleza. | HTML, CSS e JavaScript |
-| [Marmitaria Mineira](https://github.com/isaacoliveira-dev/site_marmitaria_mineira) | Página web para apresentação de cardápio. | HTML e CSS |
-| [Santoro Alimentos](https://github.com/isaacoliveira-dev/empresa-do-sogro) | Projeto de site institucional para uma empresa de alimentos. | HTML, CSS e JavaScript |
-| [Meu Amor](https://github.com/isaacoliveira-dev/meu-amor) | Projeto web com proposta pessoal e interativa. | HTML, CSS e JavaScript |
-| [Exercícios de HTML](https://github.com/isaacoliveira-dev/exercicios-de-html) | Exercícios de prática dos fundamentos de HTML. | HTML |
+|:---|:---|:---:|
+| 🔐 **Gerador de Senhas** | Geração automática de senhas por meio de lógica de programação. | `Python` |
+| 🎂 **Verificador de Idade** | Verificação de maioridade utilizando entrada de dados e estruturas condicionais. | `Python` |
+| 🎵 **Projeto Veigh** | Projeto de prática para desenvolver conceitos básicos de programação. | `Python` |
+| 💅 **Site de Manicure** | Página para divulgação de serviços, apresentação profissional e contato. | `HTML` `CSS` `JS` |
+| 🍽️ **Marmitaria Mineira** | Site para apresentação de cardápio e informações de uma marmitaria. | `HTML` `CSS` |
+| 🏢 **Santoro Alimentos** | Projeto de presença digital para uma empresa do setor alimentício. | `HTML` `CSS` `JS` |
+| ❤️ **Meu Amor** | Projeto web pessoal com elementos visuais e interativos. | `HTML` `CSS` `JS` |
+| 🌐 **Exercícios de HTML** | Atividades práticas para desenvolver a estruturação de páginas web. | `HTML` |
+
 
 ## 📚 Atualmente estudando
 
