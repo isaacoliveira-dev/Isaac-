@@ -81,7 +81,7 @@ Quero adquirir experiência profissional, aprender com outros desenvolvedores e 
 
 ## 📫 Contato
 
-- **E-mail:** isaacoliveirapizo@gmail.com
+- **E-mail:** isaacoliveirapizo89@gmail.com
 - **LinkedIn:** [linkedin.com/in/isaac-oliveira-dev](https://linkedin.com/in/isaac-oliveira-dev/)
 - **GitHub:** [github.com/isaacoliveira-dev](https://github.com/isaacoliveira-dev)
 
